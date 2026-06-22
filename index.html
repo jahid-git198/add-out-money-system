@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en ">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/money.css">
+    <!-- daisy ui -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>home page</title>
+</head>
+
+<body>
+
+
+    <div class="flex justify-center ">
+
+        <div class="mockup-phone  ">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-white grid place-content-center">
+                <!-- add money from start-->
+                <div id="addmoney">
+                    <div class="flex justify-center items-center">
+                        <div id="avarest-money"
+                            class=" flex justify-center font-bold w-40 h-30 text-center bg-green-500 text-purple-900 items-center rounded-lg text-5xl">
+                            0</div>
+                    </div>
+                    <div class=" flex justify-center gap-10 my-10">
+                        <button id="show-add-money" class="btn btn-secondary"><a href="#addmoney">Add Money</a></button>
+                        <button id="show-cash-out" class="btn btn-secondary">Cash Out</button>
+                    </div>
+
+
+
+                    <div id="addmoney-form" class=" ">
+
+                        <div>
+                            <h1 class=" text-3xl  flex justify-center  relative m-5 "> add money form </h1>
+                        </div>
+                        <h1 class="text-2xl w-40   bg-green-500 text-center p-2 rounded-lg text-purple-900   ">amount
+                        </h1>
+                        <input type="text" id="amount-money" required class="w-80 h-10 my-3 rounded-lg text-center   "
+                            placeholder="amount"><br>
+                        <h1 class="text-2xl w-40  bg-green-500 text-center p-2 rounded-lg text-purple-900">pin number
+                        </h1>
+                        <input type="pin" id="pin-number-check" class="w-80 h-10 my-3 rounded-lg text-center"
+                            placeholder="pin"><br>
+
+
+                        <div class="flex justify-center gap-10">
+                            <button id="money-click" class="btn btn-primary w-80 hover:bnt ">add money</button>
+
+
+                        </div>
+                    </div>
+                    <!-- <div class="flex justify-center gap-10">
+        <button id="money-click"  class="btn btn-primary w-80 hover:bnt " >add money</button>
+            
+    
+    </div> -->
+
+                </div>
+                <!-- cash out from  end  -->
+                <!-- cash out from strart  -->
+                <div id="cashout-filt" class="hidden">
+
+
+
+
+                    <div class="">
+                        <div>
+                            <h1 class=" text-3xl  flex justify-center  relative m-5 "> cash out money form </h1>
+                        </div>
+                        <h1 class="text-2xl w-40   bg-green-500 text-center p-2 rounded-lg text-purple-900   ">amount
+                        </h1>
+                        <input type="text" id="cashout-money" required class="w-80 h-10 my-3 rounded-lg text-center   "
+                            placeholder="amount"><br>
+                        <h1 class="text-2xl w-40  bg-green-500 text-center p-2 rounded-lg text-purple-900">pin number
+                        </h1>
+                        <input type="pin" id="pin-number-check-cashout" class="w-80 h-10 my-3 rounded-lg text-center"
+                            placeholder="pin"><br>
+
+                    </div>
+                    <div class="flex justify-center gap-10">
+                        <button id="add-cash-click" class="btn btn-primary w-80 hover:bnt ">cash out</button>
+
+
+                    </div>
+
+                </div>
+                <!-- cash out from  end  -->
+
+
+            </div>
+        </div>
+
+        <script src="js/index.js"></script>
+         
+</body>
+
+</html>
